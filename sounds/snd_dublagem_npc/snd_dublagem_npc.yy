@@ -1,0 +1,25 @@
+{
+  "$GMSound":"",
+  "%Name":"snd_dublagem_npc",
+  "audioGroupId":{
+    "name":"audiogroup_default",
+    "path":"audiogroups/audiogroup_default",
+  },
+  "bitDepth":1,
+  "bitRate":128,
+  "compression":0,
+  "conversionMode":0,
+  "duration":3.8159864,
+  "name":"snd_dublagem_npc",
+  "parent":{
+    "name":"Dublagens",
+    "path":"folders/sound/Dublagens.yy",
+  },
+  "preload":false,
+  "resourceType":"GMSound",
+  "resourceVersion":"2.0",
+  "sampleRate":44100,
+  "soundFile":"snd_dublagem_npc.mp3",
+  "type":0,
+  "volume":1.0,
+}
